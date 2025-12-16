@@ -1,0 +1,5 @@
+yt-dlp
+certifi
+pandas
+pyspark
+matplotlib
